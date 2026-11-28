@@ -10,6 +10,7 @@ Some icons are taken and modified from these icon packs:
 - MoreWaita: https://github.com/somepaulo/MoreWaita
 - MacTahoe: https://github.com/vinceliuice/MacTahoe-icon-theme
 - Papirus: https://github.com/PapirusDevelopmentTeam/papirus-icon-theme
+- Cutefish: https://github.com/cutefishos/icons
 - Deepin: https://github.com/linuxdeepin/deepin-icon-theme
 - Stylish Icon Theme: https://github.com/mjkim0727/Stylish-icon-theme
 - Plane: https://github.com/wfpaisa/plane-icon-theme
@@ -35,11 +36,12 @@ The directory structure of the theme was based on WhiteSur.
 
 - **Original / mostly original icons**: system-file-manager, dolphin, calendar
 - **McMuse**: weather, music, network, org.gnome.Tweaks, org.inkscape.Inkscape-alt
-- **WhiteSur**: settings, clock, accessories-calculator, utilities-terminal, code, contacts, jdownloader, preferences-desktop-theme, resolve
+- **WhiteSur**: settings, accessories-calculator, utilities-terminal, code, contacts, jdownloader, preferences-desktop-theme, resolve
 - **Kora**: mail
 - **MoreWaita**: onlyoffice
 - **MacTahoe**: camera
 - **Papirus**: vim
+- **Cutefish**: clock
 - **Fluent**: virtualbox
 - **Plane**: fsearch
 - **Win11 Icon Theme**: steam
