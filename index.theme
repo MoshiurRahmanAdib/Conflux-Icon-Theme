@@ -26,10 +26,15 @@ FollowsColorScheme=true
 KDE-Extensions=.svg
 
 # Directory list
-Directories=apps/scalable,apps/symbolic,devices/scalable,emblems/16,emblems/22,emblems/24,mimes/scalable,places/scalable,preferences/scalable,status/16,status/22,status/24,status/32,status/symbolic
+Directories=apps/scalable,apps/512,apps/symbolic,devices/scalable,emblems/16,emblems/22,emblems/24,mimes/scalable,places/scalable,preferences/scalable,status/16,status/22,status/24,status/32,status/symbolic
 ScaledDirectories=apps@2x/scalable,apps@2x/symbolic,devices@2x/scalable,emblems@2x/16,emblems@2x/22,emblems@2x/24,mimes@2x/scalable,places@2x/scalable,preferences@2x/scalable,status@2x/16,status@2x/22,status@2x/24,status@2x/32,status@2x/symbolic
 
 [apps/scalable]
+Size=512
+Context=Applications
+Type=Fixed
+
+[apps/512]
 Size=64
 Context=Applications
 MinSize=16
