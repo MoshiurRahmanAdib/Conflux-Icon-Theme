@@ -63,6 +63,11 @@ Folders where most icons are based on one source:
 - **Stylish Icon Theme**: /devices/
 - **WhiteSur**: /emblems/, /mimes/, /devices/
 - **MacTahoe:** /places/
+- **MoreWaita**: /apps/symbolic
+
+Other Sources:
+
+- /apps/symbolic: MoreWaita, Papirus
 
 ## Official logo/icons
 
