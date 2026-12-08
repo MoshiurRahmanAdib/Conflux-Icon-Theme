@@ -95,4 +95,7 @@ Folders where most icons are based on one source:
 - OBS Studio: obs
 - Opera browser: opera
 - Discord: discord
-- Asphalt (Gameloft): asphalt-legends- RustDesk: rustdesk
+- Syncthing: syncthing
+- Asphalt (Gameloft): asphalt-legends
+- VeraCrypt: veracrypt
+- RustDesk: rustdesk
