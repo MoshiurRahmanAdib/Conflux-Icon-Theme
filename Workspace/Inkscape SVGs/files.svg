@@ -190,15 +190,14 @@
          in2="SourceGraphic"
          id="feComposite61" />
     </filter>
-    <clipPath
-       clipPathUnits="userSpaceOnUse"
-       id="clipPath3">
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask1">
       <path
-         id="path3"
+         id="path4"
          style="display:inline;fill:#fefefe;fill-opacity:1"
-         inkscape:label="back"
          d="M 16,4 A 12,12 0 0 0 4,16 v 32 c 0,0.493007 0.03849,0.976027 0.095703,1.453125 a 12,12 0 0 0 0.046875,0.314453 c 0.059387,0.404468 0.1379065,0.801345 0.2363281,1.191406 a 12,12 0 0 0 0.0625,0.246094 c 0.2714388,0.98694 0.6632304,1.920714 1.1621094,2.78711 a 12,12 0 0 0 0.013672,0.02148 c 0.2554544,0.441466 0.5398187,0.864322 0.8476563,1.267578 a 12,12 0 0 0 0.027344,0.03711 c 0.6329261,0.822538 1.3669155,1.556527 2.1894531,2.189453 a 12,12 0 0 0 0.037109,0.02734 c 0.4032561,0.307838 0.826112,0.592202 1.2675781,0.847656 a 12,12 0 0 0 0.021484,0.01367 c 0.866396,0.498879 1.80017,0.890671 2.78711,1.16211 a 12,12 0 0 0 0.246094,0.0625 c 0.390061,0.09842 0.786938,0.176941 1.191406,0.236328 a 12,12 0 0 0 0.314453,0.04687 C 15.023973,59.96151 15.506993,60 16,60 h 32 c 0.493007,0 0.976027,-0.03849 1.453125,-0.0957 a 12,12 0 0 0 0.314453,-0.04687 c 0.404468,-0.05939 0.801345,-0.137907 1.191406,-0.236328 a 12,12 0 0 0 0.246094,-0.0625 c 1.498887,-0.41224 2.875869,-1.10715 4.076172,-2.023438 a 12,12 0 0 0 0.03711,-0.02734 c 0.822538,-0.632926 1.556527,-1.366915 2.189453,-2.189453 a 12,12 0 0 0 0.02734,-0.03711 c 0.916288,-1.200303 1.611198,-2.577285 2.023438,-4.076172 a 12,12 0 0 0 0.0625,-0.246094 c 0.09842,-0.390061 0.176941,-0.786938 0.236328,-1.191406 a 12,12 0 0 0 0.04687,-0.314453 C 59.96151,48.976027 60,48.493007 60,48 V 28 22 A 12,12 0 0 0 52.244141,10.775391 C 50.245409,8.8092141 47.45457,7.6688689 44.425781,7.8476562 L 30.255859,8.6835938 A 7.4558442,7.4558442 0 0 1 30.011719,8.5097656 L 25.988281,5.4902344 A 7.4558442,7.4558442 0 0 0 21.515625,4 Z" />
-    </clipPath>
+    </mask>
   </defs>
   <sodipodi:namedview
      id="namedview3"
@@ -211,9 +210,9 @@
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
      inkscape:zoom="7.9999996"
-     inkscape:cx="10.312501"
-     inkscape:cy="27.687501"
-     inkscape:current-layer="g64">
+     inkscape:cx="15.187501"
+     inkscape:cy="19.062501"
+     inkscape:current-layer="svg3">
     <inkscape:grid
        id="grid3"
        units="px"
@@ -232,11 +231,13 @@
   </sodipodi:namedview>
   <g
      id="g64"
-     clip-path="url(#clipPath3)">
+     clip-path="none"
+     mask="url(#mask1)">
     <g
-       id="g67">
+       id="g67"
+       style="display:inline">
       <path
-         style="fill-opacity:1;fill:url(#linearGradient9);display:inline;filter:url(#filter61)"
+         style="display:inline;fill:url(#linearGradient9);fill-opacity:1;filter:url(#filter61)"
          d="m 16,4 h 5.514719 a 7.4558442,7.4558442 18.434949 0 1 4.473506,1.4911688 l 4.02355,3.0176624 A 7.4558442,7.4558442 18.434949 0 0 34.485281,10 H 48 A 12,12 45 0 1 60,22 V 48 A 12,12 135 0 1 48,60 L 16,60 A 12,12 45 0 1 4,48 V 16 A 12,12 135 0 1 16,4 Z"
          id="path1"
          sodipodi:nodetypes="ccccccc"
@@ -246,9 +247,9 @@
       <g
          id="g23"
          inkscape:label="files"
-         style="filter:url(#filter40)">
+         style="display:inline;filter:url(#filter40)">
         <rect
-           style="display:inline;fill:#9aafc8;fill-opacity:1;stroke-width:2.05682;stroke-opacity:0.499566"
+           style="display:inline;fill:#b6bec8;fill-opacity:1;stroke-width:2.05682;stroke-opacity:0.499566"
            id="rect23"
            width="48"
            height="42.944271"
@@ -269,19 +270,20 @@
            transform="rotate(4.6826377)" />
       </g>
       <rect
-         style="fill-opacity:1;fill:url(#linearGradient7);display:inline;filter:url(#filter59)"
+         style="display:inline;fill:url(#linearGradient7);fill-opacity:1;filter:url(#filter59)"
          id="rect4"
          width="56"
          height="44"
          x="4"
          y="16"
          rx="12"
-         ry="12" />
+         ry="12"
+         inkscape:label="front" />
     </g>
     <g
        id="g66"
        inkscape:label="Overlays"
-       style="display:inline">
+       style="display:none">
       <path
          id="path2"
          style="font-variation-settings:normal;display:none;vector-effect:none;fill:#ffffff;fill-opacity:0.4;stroke-width:1.22172;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
@@ -290,7 +292,7 @@
          inkscape:label="Dolphin (original)" />
       <path
          id="rect1"
-         style="font-variation-settings:normal;display:none;vector-effect:none;fill:#ffffff;fill-opacity:0.4;stroke-width:1.22172;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
+         style="display:none;fill:#ffffff;fill-opacity:0.4"
          d="m 32.095703,29 c -3.444606,0.02285 -7.709405,1.001424 -12.896484,3.816406 -7.19659,3.905527 -11.2119517,9.649097 -15.1914065,15.638672 0.2285074,6.186885 5.098698,11.147465 11.2460935,11.521484 h 0.02149 L 36,59.990234 c 0.497861,-9.513248 5.136427,-12.340822 12.359375,-20.65039 0,0 4.57554,-4.041265 3.554687,-7.845703 C 50.83327,27.466348 42.463458,32.355074 41.529297,31.755859 39.59737,30.51666 36.524475,28.970704 32.095703,29 Z m 18.863281,3.666016 c -2.165738,2.838745 -4.854951,5.585963 -8.509765,8.953125 -3.564432,3.283889 -9.687827,7.955107 -9.972657,7.46289 -0.07759,-0.133961 6.282499,-4.996218 9.355469,-7.833984 3.313028,-3.059448 6.205082,-5.763408 9.126953,-8.582031 z m -26.24414,14.24414 c 0.92776,0 1.68164,0.923884 1.68164,2.0625 0,1.138615 -0.75388,2.0625 -1.68164,2.0625 -0.92776,0 -1.679688,-0.923885 -1.679688,-2.0625 0,-1.138616 0.751928,-2.0625 1.679688,-2.0625 z"
          inkscape:label="Dolphin" />
     </g>
