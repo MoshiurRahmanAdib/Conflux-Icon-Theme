@@ -104,3 +104,4 @@ Other Sources:
 - Asphalt (Gameloft): asphalt-legends
 - VeraCrypt: veracrypt
 - RustDesk: rustdesk
+- OpenCode: opencode
