@@ -81,6 +81,7 @@ Other Sources:
 - OpenAI: chatgpt
 - Proton.me: proton-vpn, proton-pass, proton-authenticator
 - JetBrains: clion, datagrip, dataspell, dotmemory, dottrace, goland, intellij-idea, phpstorm, pycharm, rider, rubymine, rustrover, webstorm
+- Signal (signal.org): signal
 - Google: chrome
 - Notion: notion
 - Affinity Studio: affinity
