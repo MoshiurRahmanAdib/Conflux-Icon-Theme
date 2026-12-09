@@ -120,9 +120,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#000000"
      showgrid="false"
-     inkscape:zoom="1.4142136"
-     inkscape:cx="-289.20667"
-     inkscape:cy="36.415999"
+     inkscape:zoom="8.0000002"
+     inkscape:cx="13.4375"
+     inkscape:cy="74.062498"
      inkscape:current-layer="g236"><inkscape:grid
        id="grid3"
        units="px"
@@ -356,6 +356,6 @@
          x="0"
          y="0" /></g><path
        id="path258"
-       style="display:inline;fill-opacity:1;stroke-width:0.254001;stroke-dasharray:none;paint-order:stroke fill markers;fill:#000000;opacity:0.4"
+       style="display:inline;fill-opacity:1;stroke-width:0.254001;stroke-dasharray:none;paint-order:stroke fill markers;fill:#000000;opacity:0.3"
        d="M 16 4.2871094 L 0 32 L 16 59.712891 L 48 59.712891 L 64 32 L 48 4.2871094 L 16 4.2871094 z M 18 7.7519531 L 46 7.7519531 L 60 32 L 46 56.248047 L 18 56.248047 L 4 32 L 18 7.7519531 z "
        inkscape:label="frame" /></g></svg>
