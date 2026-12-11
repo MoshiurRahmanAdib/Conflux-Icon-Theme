@@ -16,6 +16,7 @@ Some icons are taken and modified from these icon packs:
 - Plane: https://github.com/wfpaisa/plane-icon-theme
 - Fluent: https://github.com/vinceliuice/Fluent-icon-theme
 - Win11 Icon Theme: https://github.com/yeyushengfan258/win11-icon-theme
+- Mojave CT: https://github.com/zayronxio/Mojave-CT
 
 Some are original icons by me.
 
@@ -46,6 +47,7 @@ The directory structure of the theme was based on WhiteSur.
 - **Plane**: fsearch
 - **Win11 Icon Theme**: steam
 - **Deepin**: archive
+- **Mojave CT**: system-help
 - **Official logo/icons**: (See below)
 
 ### Places icons
