@@ -109,3 +109,4 @@ Other Sources:
 - RustDesk: rustdesk
 - OpenCode: opencode
 - Shutter Encoder: shutter-encoder
+- Blip: blip
