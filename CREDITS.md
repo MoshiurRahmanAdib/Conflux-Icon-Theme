@@ -38,7 +38,7 @@ The directory structure of the theme was based on WhiteSur.
 - **Original / mostly original icons**: system-file-manager, dolphin, calendar
 - **McMuse**: weather, music, network, org.gnome.Tweaks, org.inkscape.Inkscape-alt
 - **WhiteSur**: settings, accessories-calculator, utilities-terminal, code, contacts, jdownloader, preferences-desktop-theme, resolve
-- **Kora**: mail
+- **Kora**: mail, shutter-encoder
 - **MoreWaita**: onlyoffice
 - **MacTahoe**: camera
 - **Papirus**: vim
@@ -108,3 +108,4 @@ Other Sources:
 - VeraCrypt: veracrypt
 - RustDesk: rustdesk
 - OpenCode: opencode
+- Shutter Encoder: shutter-encoder
