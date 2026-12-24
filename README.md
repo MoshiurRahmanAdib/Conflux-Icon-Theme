@@ -9,7 +9,7 @@ A beautiful, modern, and neutral icon theme for Linux that makes all icons feel 
 - **Modern, clean, beautiful icons**: The most important, of course.
 - **Compatible with unthemed icons**: Icons that aren't included in Conflux should still fit in reasonably well.
 - **Freeform shapes**: Icons are not necessarily bound to circle, square, squircle, or other fixed shapes. This allows more flexibility. Because Linux apps don't have some standard app icon design to follow, many of them have their own shapes; they should still fit in without looking out of place.
-- **Preserve good icons**: Icons that are already well-designed and fit the style, or are recognizable logos (e.g. Firefox), aren't modified unless necessary or significant improvement is possible. Many icons are simply resized, repositioned, or have their background shape changed/removed. Some examples of this: ![Before / After](images/before-after-1.png)
+- **Preserve good icons**: Icons that are already well-designed and fit the style, or are recognizable logos (e.g. Firefox), aren't modified unless necessary or significant improvement is possible. Many icons are simply resized, repositioned, or have their background shape changed/removed.
 - **Universal visual language**: Conflux doesn't follow some distinctive art style, but rather has a neutral, versatile visual language. This additionally keeps it compatible with unthemed icons.
 - **Invisible**: Conflux should blend seamlessly into your system, so that you don't even notice you're using an icon theme.
 
@@ -83,10 +83,11 @@ See [this]() for more info.
 
 ## To-Do
 
-[Issues](https://github.com/MoshiurRahmanAdib/Conflux-Icon-Theme/issues)
-
+- [ ] [Issues](https://github.com/MoshiurRahmanAdib/Conflux-Icon-Theme/issues)
 - [ ] Add GitHub Wiki, Contributing, Design Guidelines, and other resources.
+- [ ] Symbolic icons
 - [ ] Improve support for other desktop environments
+- [ ] Builder scripts
 - [ ] Add a TUI script for options
     - [ ] Folder colors / accent colors
 - [ ] Better [places](places) icons
