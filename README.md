@@ -92,6 +92,7 @@ See [this]() for more info.
     - [ ] Folder colors / accent colors
 - [ ] Better [places](places) icons
 - [ ] Better [devices](devices) icons
+- [ ] Rewrite README.md
 
 ## Folders
 
